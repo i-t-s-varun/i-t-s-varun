@@ -1,4 +1,4 @@
-<!-- ═══════════════ HEADER ═══════════════ -->
+<!-- ═══════════════HEADER═══════════════ -->
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Varun%20Mathur&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=I'm%20a%20 Full-Stack%20Web%20Developer%20&descAlignY=58&descSize=20" width="100%" alt="header"/>
