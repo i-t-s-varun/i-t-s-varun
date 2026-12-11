@@ -1,17 +1,11 @@
 <!-- ═══════════════ HEADER ═══════════════ -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Varun%20Mathur&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Web%20Developer%20%7C%20BCA%20Student&descAlignY=58&descSize=20" width="100%" alt="header"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Varun%20Mathur&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=I'm%20a%20 Full-Stack%20Web%20Developer%20&descAlignY=58&descSize=20" width="100%" alt="header"/>
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=Hi+%F0%9F%91%8B%2C+I'm+Varun+Mathur;BCA+Student+%7C+AI+%26+Cyber+Security;Full-Stack+Web+Developer;I+build+responsive+web+applications;Always+learning%2C+always+building+%F0%9F%9A%80" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=Hi+%F0%9F%91%8B%2C+I'm+Varun+Mathur;I+can+build+responsive+web+applications;Always+learning%2C+always+building+%F0%9F%9A%80" alt="Typing SVG" />
 </a>
-
-<br/>
-
-![Profile Views](https://komarev.com/ghpvc/?username=i-t-s-varun&label=Profile%20Views&color=00d9ff&style=for-the-badge)
-![Followers](https://img.shields.io/github/followers/i-t-s-varun?style=for-the-badge&logo=github&color=2c5364&labelColor=0f2027)
-![Repos](https://img.shields.io/github/stars/i-t-s-varun?style=for-the-badge&logo=github&color=2c5364&labelColor=0f2027)
 
 </div>
 
@@ -19,20 +13,17 @@
 
 ## 👨‍💻 About Me
 
-```js
-const varun = {
-  name: "Varun Mathur",
-  role: "Full-Stack Web Developer (Entry-Level)",
-  education: "BCA @ Teerthanker Mahaveer University (2024 - 2027)",
-  cgpa: "8.86 / 10",
-  specialization: ["AI", "Cyber Security"],
-  location: "Moradabad, India 🇮🇳",
-  languages: ["English", "Hindi"],
-  currentlyBuilding: "Food Hub — E-Restaurant Website",
-  lookingFor: "Web Developer / Software Developer roles",
-  funFact: "I turn coffee into responsive web apps ☕➡️💻"
-};
-```
+  Name: Varun Mathur
+  Role: Full-Stack Web Developer 
+  education: BCA @ Teerthanker Mahaveer University (2024 - 2027)
+  Specialization: [AI , Cyber Security]
+  Location: Moradabad , India 🇮🇳
+  Languages:  English , Hindi
+  FunFact: "I can turn your every day coffee into a responsive web apps ☕
+
+---
+
+## 👨‍💻 M
 
 - 🎓 Motivated BCA student with a strong foundation in web development and programming
 - 🌐 Building responsive, scalable web applications with modern technologies
@@ -167,16 +158,6 @@ const varun = {
 
 ---
 
-## 🏆 GitHub Trophies
-
-<div align="center">
-
-[![trophy](https://github-profile-trophy.vercel.app/?username=i-t-s-varun&theme=onedark&no-frame=true&no-bg=true&margin-w=10&column=7)](https://github.com/ryo-ma/github-profile-trophy)
-
-</div>
-
----
-
 ## 🎯 Currently
 
 - 🔭 Building **Food Hub** with a team
@@ -186,7 +167,7 @@ const varun = {
 
 ---
 
-## 📫 Let's Connect
+## 📫 Contact me from ⤵️
 
 <div align="center">
 
