@@ -4,7 +4,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Varun%20Mathur&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=I%27m%20a%20Full-Stack%20Web%20Developer&descAlignY=58&descSize=20" width="100%" alt="header"/>
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=750&lines=Hi+%F0%9F%91%8B%2C+I'm+Varun+Mathur;Welcome+to+my+profile+%F0%9F%A4%A9;I+can+build+responsive+web+applications;Scroll+down+to+know+more+about+me+%F0%9F%A4%A0" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=750&lines=Hi+%F0%9F%91%8B%2C+I'm+Varun+Mathur;Welcome+to+my+profile+%F0%9F%A4%A9;I+can+build+responsive+web+applications;Scroll+down+to+know+more+about+me+and+my+projects+%F0%9F%A4%A0" alt="Typing SVG" />
 </a>
 
 </div>
