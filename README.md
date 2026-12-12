@@ -14,21 +14,26 @@
 ## 👨‍💻 About Me
 
 * **Name:** Varun Mathur
-* **Role:** Full-Stack Web Developer
-* **Education:** BCA @ Teerthanker Mahaveer University (2024 - 2027)
-* **Specialization:** AI, Cyber Security
-* **Location:** Moradabad, India 🇮🇳
-* **Languages:** English, Hindi
-* **Fun Fact:** I can turn your everyday coffee into responsive web apps ☕
+* **Role:** Web Developer, AI/ML Engineer
+* **Education:** Final year BCA Student  * **College:**Teerthanker Mahaveer University 
+* **Specialization:** AI, Cyber Security, Web Development 
+* **Location:** Moradabad(UP), India 🇮🇳
+* **Languages Known:** English, Hindi
+* **My Hobbies:** Reading Books 📚, Playing Games 🎮, Travelling 🏕️
+* **Fun Fact:** I can turn your everyday coffee into responsive web app ☕
 
 ---
 
 ## 👨‍💻 More about me
 
-- 🎓 Motivated BCA student with a strong foundation in web development and programming
-- 🌐 Building responsive, scalable web applications with modern technologies
-- 🔐 Exploring the intersection of **AI** and **Cyber Security**
-- 💼 Seeking an entry-level role to contribute to real-world projects while growing as an IT professional
+🎓 Motivated BCA student with a strong foundation in web development,
+programming, and computer science.
+
+🤖 Currently learning AI/ML concepts, Python, and data-driven technologies to advance my skills and grow professionally in the AI field.
+
+🚀 Interested in integrating AI capabilities into web applications to build smarter, more efficient, and innovative digital solutions.
+
+💡 Believe in continuous learning, problem-solving, and experimenting with new technologies to improve my technical skills.
 
 ---
 
@@ -140,7 +145,27 @@
 
 ---
 
-## 📊 GitHub Stats
+## 📫 Contact me from ⤵️
+
+<div align="center">
+
+<a href="https://www.linkedin.com/in/varun-mathur-25a2693b1"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+<a href="mailto:varunmathur0101@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+<a href="https://github.com/i-t-s-varun"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
+
+<br/><br/>
+
+<img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="60" alt="coding"/>
+
+> *"First, solve the problem. Then, write the code."*
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer" width="100%" alt="footer"/>
+
+</div>
+
+---
+
+## 📊 GitHub Stats 🤖
 
 <div align="center">
 
@@ -156,29 +181,5 @@
 
 </div>
 
----
 
-## 🎯 Currently
 
-- 🔭 Building **Food Hub** with a team
-- 🌱 Learning **React**, backend architecture, and cyber security fundamentals
-- 🤝 Open to collaborating on web development projects
-- 💬 Ask me about **HTML, CSS, JavaScript, Node.js, MongoDB**
-
----
-
-## 📫 Contact me from ⤵️
-
-<div align="center">
-
-<a href="https://www.linkedin.com/in/varun-mathur-25a2693b1"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-<a href="mailto:varunmathur0101@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-<a href="https://github.com/mathurvarun900-lgtm"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
-
-<br/><br/>
-
-> *"First, solve the problem. Then, write the code."*
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer" width="100%" alt="footer"/>
-
-</div>
