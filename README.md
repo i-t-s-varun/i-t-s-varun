@@ -1,7 +1,7 @@
 <!-- ═══════════════ HEADER ═══════════════ -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=140&section=header&text=Hello&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=40" width="100%" alt="header"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=140&section=header&text=Hello!&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=40" width="100%" alt="header"/>
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=34&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=1100&height=80&lines=Hi+%F0%9F%91%8B%2C+I'm+Varun+Mathur;Welcome+to+my+profile+%F0%9F%A4%A9;I+am+a+Web+Developer+%F0%9F%A7%91%E2%80%8D%F0%9F%92%BB;I+can+build+responsive+web+applications;Scroll+down+to+know+more+about+me+and+my+projects+%F0%9F%A4%A0" alt="Typing SVG" />
@@ -21,7 +21,7 @@
 * **Role:** Web Developer, AI/ML Engineer
 * **Education:** Final year BCA Student, College: Teerthanker Mahaveer University
 * **Specialization:** AI, Cyber Security, Web Development
-* **Location:** 📍 Moradabad (UP), India
+* **Location:**  Moradabad (UP), India
 * **Fun Fact:** I can turn your everyday coffee into responsive web apps ☕
 
 </td>
@@ -43,8 +43,6 @@ programming, and computer science.
 🚀 Interested in integrating AI capabilities into web applications to build smarter, more efficient, and innovative digital solutions.
 
 💡 Believe in continuous learning, problem-solving, and experimenting with new technologies to improve my technical skills.
-
-🛠️ Enjoy working on practical projects that transform ideas into real-world applications.
 
 💼 Seeking job and internship opportunities where I can contribute my skills, gain industry experience, and grow as a developer and AI/ML professional.
 
