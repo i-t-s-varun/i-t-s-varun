@@ -61,7 +61,7 @@ programming, and computer science.
 
 ---
 
-## 🚀 Featured Projects
+## 🚀 My Projects
 
 <table>
   <tr>
@@ -116,7 +116,7 @@ programming, and computer science.
 
 ---
 
-## 💼 Experience
+## 💼 Work Experience
 
 <div align="center">
 
@@ -132,7 +132,7 @@ programming, and computer science.
 
 ---
 
-## 📜 Certifications
+## 📜 My Certifications
 
 <div align="center">
 
